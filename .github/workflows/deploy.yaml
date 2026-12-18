@@ -34,6 +34,7 @@ jobs:
           }
           check /t/smoketest 302 https://lazytax.club/t/smoketest
           check /f/smoketest 302 https://lazytax.club/f/smoketest
+          check /c/smoketest 302 https://lazytax.club/c/smoketest
           aasa=$(curl -sf "$base/.well-known/apple-app-site-association")
-          for p in '/t/*' '/f/*'; do echo "$aasa" | jq -e --arg p "$p" '[.applinks.details[].components[]."/"] | index($p)' >/dev/null; done
+          for p in '/t/*' '/f/*' '/c/*'; do echo "$aasa" | jq -e --arg p "$p" '[.applinks.details[].components[]."/"] | index($p)' >/dev/null; done
           curl -sf "$base/.well-known/assetlinks.json" | jq -e 'length == 6' >/dev/null

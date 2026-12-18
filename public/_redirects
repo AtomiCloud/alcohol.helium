@@ -8,3 +8,7 @@
 # argon's invite page, which also carries the link-preview (Open Graph) tags
 # that WhatsApp, Messages and others show when the link is shared.
 /f/*  https://lazytax.club/f/:splat  302
+
+# Circle owner links (t.lazytax.club/c/{code}) for people without the app:
+# argon's circle invite page.
+/c/*  https://lazytax.club/c/:splat  302
