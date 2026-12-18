@@ -19,6 +19,10 @@
           {
             "/": "/f/*",
             "comment": "Friend invites: open the neon app to accept the invite"
+          },
+          {
+            "/": "/c/*",
+            "comment": "Circle owner links: open the neon app to join a friend quest circle"
           }
         ]
       }
